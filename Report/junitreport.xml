@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="8" time="59.972536">
+    <testcase classname="To verify bottom link functionality on the Inmakes home page" name="To validate the bottom links are present and working on the Inmakes home page" time="16.56639">
+        <system-out><![CDATA[Given to launch the browser and maximize the window.........................passed
+When to launch the url of the Inmakes home page.............................passed
+And to verify the presence of the bottom links..............................passed
+And to click each link one by one and verify navigation.....................passed
+Then To close the entire browser............................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate search and add to cart functionality in the LMS application" name="To validate adding 'Software Testing Internship' course to the cart" time="13.786543">
+        <system-out><![CDATA[Given the user is on the homepage...........................................passed
+When the user clicks the search box.........................................passed
+And searches for "Software Testing".........................................passed
+And clicks on "Add to cart" for the Software Testing Internship course......passed
+Then the button should change to "Remove from cart".........................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the Login functionality of Inmkaes home page" name="To verify the login page title of Inmakes home page" time="3.186977">
+        <system-out><![CDATA[Given user launches the login page..........................................passed
+Then the page title should be "Home | INMAKES LEARNING HUB".................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the Login functionality of Inmkaes home page" name="To validate login with invalid credentials" time="6.622483">
+        <system-out><![CDATA[Given To launch the chrome browser and maximize the window..................passed
+When to launch the url of Inmakes home page.................................passed
+And user has to pass the data "inmakes@gmail.com" in email field............passed
+And user has to pass the data "password"in password field...................passed
+And user has to click the login button......................................passed
+Then user has to close the browser..........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the Login functionality of Inmkaes home page" name="To validate login with invalid credentials 2" time="7.064371">
+        <system-out><![CDATA[Given To launch the chrome browser and maximize the window..................passed
+When to launch the url of Inmakes home page.................................passed
+And user has to pass the data "ram@gmail.com" in email field................passed
+And user has to pass the data "123"in password field........................passed
+And user has to click the login button......................................passed
+Then user has to close the browser..........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the Login functionality of Inmkaes home page" name="To validate login with invalid credentials 3" time="4.41944">
+        <system-out><![CDATA[Given To launch the chrome browser and maximize the window..................passed
+When to launch the url of Inmakes home page.................................passed
+And user has to pass the data "brother@gmail.com" in email field............passed
+And user has to pass the data "456"in password field........................passed
+And user has to click the login button......................................passed
+Then user has to close the browser..........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the Login functionality of Inmkaes home page" name="To validate login with invalid credentials 4" time="3.881596">
+        <system-out><![CDATA[Given To launch the chrome browser and maximize the window..................passed
+When to launch the url of Inmakes home page.................................passed
+And user has to pass the data "testing@gmail.com" in email field............passed
+And user has to pass the data "2525"in password field.......................passed
+And user has to click the login button......................................passed
+Then user has to close the browser..........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the Login functionality of Inmkaes home page" name="To validate login with invalid credentials 5" time="4.444736">
+        <system-out><![CDATA[Given To launch the chrome browser and maximize the window..................passed
+When to launch the url of Inmakes home page.................................passed
+And user has to pass the data "devil@gmail.com" in email field..............passed
+And user has to pass the data "93546"in password field......................passed
+And user has to click the login button......................................passed
+Then user has to close the browser..........................................passed
+]]></system-out>
+    </testcase>
+</testsuite>

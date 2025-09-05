@@ -1,0 +1,711 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-05T08:45:37.945Z",
+        "line": 2,
+        "name": "To validate the bottom links are present and working on the Inmakes home page",
+        "description": "",
+        "id": "to-verify-bottom-link-functionality-on-the-inmakes-home-page;to-validate-the-bottom-links-are-present-and-working-on-the-inmakes-home-page",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 4148428400,
+              "status": "passed"
+            },
+            "line": 3,
+            "name": "to launch the browser and maximize the window",
+            "match": {
+              "location": "BottomPageLinks.to_launch_the_browser_and_maximize_the_window()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 6070139600,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "to launch the url of the Inmakes home page",
+            "match": {
+              "location": "BottomPageLinks.to_launch_the_url_of_the_Inmakes_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 557872900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "to verify the presence of the bottom links",
+            "match": {
+              "location": "BottomPageLinks.to_verify_the_presence_of_the_bottom_links()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 5409794100,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "to click each link one by one and verify navigation",
+            "match": {
+              "location": "BottomPageLinks.to_click_each_link_one_by_one_and_verify_navigation()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 344245800,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To close the entire browser",
+            "match": {
+              "location": "BottomPageLinks.to_close_the_entire_browser()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "To verify bottom link functionality on the Inmakes home page",
+    "description": "",
+    "id": "to-verify-bottom-link-functionality-on-the-inmakes-home-page",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/BottomPageLinks.feature",
+    "tags": []
+  },
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-05T08:45:54.512Z",
+        "line": 2,
+        "name": "To validate adding \u0027Software Testing Internship\u0027 course to the cart",
+        "description": "",
+        "id": "to-validate-search-and-add-to-cart-functionality-in-the-lms-application;to-validate-adding--software-testing-internship--course-to-the-cart",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3082305700,
+              "status": "passed"
+            },
+            "line": 3,
+            "name": "the user is on the homepage",
+            "match": {
+              "location": "SearchAndAddToCart.the_user_is_on_the_homepage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3541483000,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "the user clicks the search box",
+            "match": {
+              "location": "SearchAndAddToCart.the_user_clicks_the_search_box()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2747951300,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "searches for \"Software Testing\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Software Testing\"",
+                  "offset": 13
+                }
+              ],
+              "location": "SearchAndAddToCart.searches_for(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 3230745400,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "clicks on \"Add to cart\" for the Software Testing Internship course",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Add to cart\"",
+                  "offset": 10
+                }
+              ],
+              "location": "SearchAndAddToCart.clicks_on_for_the_Software_Testing_Internship_course(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1174791100,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "the button should change to \"Remove from cart\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Remove from cart\"",
+                  "offset": 28
+                }
+              ],
+              "location": "SearchAndAddToCart.the_button_should_change_to(String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "To validate search and add to cart functionality in the LMS application",
+    "description": "",
+    "id": "to-validate-search-and-add-to-cart-functionality-in-the-lms-application",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/SearchAndAddToCart.feature",
+    "tags": []
+  },
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-05T08:46:08.309Z",
+        "line": 3,
+        "name": "To verify the login page title of Inmakes home page",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-inmkaes-home-page;to-verify-the-login-page-title-of-inmakes-home-page",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2971200700,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "user launches the login page",
+            "match": {
+              "location": "UserLogin.user_launches_the_login_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 206981000,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "the page title should be \"Home | INMAKES LEARNING HUB\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Home | INMAKES LEARNING HUB\"",
+                  "offset": 25
+                }
+              ],
+              "location": "UserLogin.the_page_title_should_be(String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-05T08:46:11.497Z",
+        "line": 18,
+        "name": "To validate login with invalid credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-inmkaes-home-page;to-validate-login-with-invalid-credentials;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1342632000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the chrome browser and maximize the window",
+            "match": {
+              "location": "UserLogin.to_launch_the_chrome_browser_and_maximize_the_window()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3883051400,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "to launch the url of Inmakes home page",
+            "match": {
+              "location": "UserLogin.to_launch_the_url_of_Inmakes_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 175145800,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user has to pass the data \"inmakes@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"inmakes@gmail.com\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 277200600,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "user has to pass the data \"password\"in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"password\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 772018000,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user has to click the login button",
+            "match": {
+              "location": "UserLogin.user_has_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 154456300,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "user has to close the browser",
+            "match": {
+              "location": "UserLogin.user_has_to_close_the_browser()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-05T08:46:18.120Z",
+        "line": 19,
+        "name": "To validate login with invalid credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-inmkaes-home-page;to-validate-login-with-invalid-credentials;;3",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1145159900,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the chrome browser and maximize the window",
+            "match": {
+              "location": "UserLogin.to_launch_the_chrome_browser_and_maximize_the_window()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3547474100,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "to launch the url of Inmakes home page",
+            "match": {
+              "location": "UserLogin.to_launch_the_url_of_Inmakes_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 345563000,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user has to pass the data \"ram@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"ram@gmail.com\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 77045200,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "user has to pass the data \"123\"in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"123\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1619691700,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user has to click the login button",
+            "match": {
+              "location": "UserLogin.user_has_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 325914800,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "user has to close the browser",
+            "match": {
+              "location": "UserLogin.user_has_to_close_the_browser()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-05T08:46:25.186Z",
+        "line": 20,
+        "name": "To validate login with invalid credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-inmkaes-home-page;to-validate-login-with-invalid-credentials;;4",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1696181200,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the chrome browser and maximize the window",
+            "match": {
+              "location": "UserLogin.to_launch_the_chrome_browser_and_maximize_the_window()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2282486000,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "to launch the url of Inmakes home page",
+            "match": {
+              "location": "UserLogin.to_launch_the_url_of_Inmakes_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 137099500,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user has to pass the data \"brother@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"brother@gmail.com\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 70741200,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "user has to pass the data \"456\"in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"456\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 82278500,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user has to click the login button",
+            "match": {
+              "location": "UserLogin.user_has_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 146178400,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "user has to close the browser",
+            "match": {
+              "location": "UserLogin.user_has_to_close_the_browser()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-05T08:46:29.607Z",
+        "line": 21,
+        "name": "To validate login with invalid credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-inmkaes-home-page;to-validate-login-with-invalid-credentials;;5",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1178283200,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the chrome browser and maximize the window",
+            "match": {
+              "location": "UserLogin.to_launch_the_chrome_browser_and_maximize_the_window()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2224709200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "to launch the url of Inmakes home page",
+            "match": {
+              "location": "UserLogin.to_launch_the_url_of_Inmakes_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 159794000,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user has to pass the data \"testing@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"testing@gmail.com\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 72857100,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "user has to pass the data \"2525\"in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"2525\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 82122300,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user has to click the login button",
+            "match": {
+              "location": "UserLogin.user_has_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 161132800,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "user has to close the browser",
+            "match": {
+              "location": "UserLogin.user_has_to_close_the_browser()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-05T08:46:33.488Z",
+        "line": 22,
+        "name": "To validate login with invalid credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality-of-inmkaes-home-page;to-validate-login-with-invalid-credentials;;6",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1350472600,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To launch the chrome browser and maximize the window",
+            "match": {
+              "location": "UserLogin.to_launch_the_chrome_browser_and_maximize_the_window()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2526012600,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "to launch the url of Inmakes home page",
+            "match": {
+              "location": "UserLogin.to_launch_the_url_of_Inmakes_home_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 158683300,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user has to pass the data \"devil@gmail.com\" in email field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"devil@gmail.com\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_email_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 78057000,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "user has to pass the data \"93546\"in password field",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"93546\"",
+                  "offset": 26
+                }
+              ],
+              "location": "UserLogin.user_has_to_pass_the_data_in_password_field(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 103017500,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user has to click the login button",
+            "match": {
+              "location": "UserLogin.user_has_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 225657900,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "user has to close the browser",
+            "match": {
+              "location": "UserLogin.user_has_to_close_the_browser()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "To validate the Login functionality of Inmkaes home page",
+    "description": "",
+    "id": "to-validate-the-login-functionality-of-inmkaes-home-page",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/UserLogin.feature",
+    "tags": []
+  }
+]
